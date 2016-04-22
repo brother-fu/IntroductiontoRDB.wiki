@@ -1,14 +1,16 @@
-### SQL injection
+## SQL injection
+- [x] Cause
 insert 语句本来应该座位变量插入的，被当成了sql 语句执行
 ```SQL
 '); delete from posts; --
 ```
-Solution, 千万不要用string replacement, 而是用传入参数 
+- [x] Solution, 千万不要用string replacement, 而是用传入参数 
 ```python
 cur.execute("insert into posts(content) values(%s)", (content,))
 ```
 
-### Script injection Attack
+## Script injection Attack
+- [x] Cause
 浏览器用自己的方式解释语句
 ```javascript
 <script>
@@ -19,3 +21,5 @@ setTimeout(function() {
 }, 2500);
 </script>
 ```
+- [x] Solution
+Python bleach
