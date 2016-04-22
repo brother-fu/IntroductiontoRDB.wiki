@@ -23,3 +23,4 @@ setTimeout(function() {
 ```
 - [x] Solution
 Python bleach
+[bleach doc](http://bleach.readthedocs.org/en/latest/clean.html#stripping-markup)
