@@ -5,4 +5,4 @@
 - There is a unique Key in every row, every other column decribes something about the key.
 - non-Key row that does not describe the key should be in different table.
 - **Rows shouldn't describe relationship that does not exist.**
-  e.g people technology, language应该分属两个不同table
+  e.g people technology, language应该分属两个不同table, non Key columns应该是有relation关系的
