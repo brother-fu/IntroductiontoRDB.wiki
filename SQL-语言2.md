@@ -7,10 +7,16 @@ select Id from
 ```
 
 
-**Where 后用`select count(X)` 做条件的很常用**
+**Where 后用`select count(X)` 做条件的很常用 :yum:**
 ```SQL
 select Y.Name, X.Name, X.Salary
 from Employee X, Department Y
 where X.departmentId = Y.Id and 
 (select count(distinct Salary) from Employee where DepartmentId = X.DepartmentId and Salary > X.Salary) < 3
+```
+
+
+## CASE 语句
+```SQL
+(CASE WHEN A.Salary<T.Salary THEN 1 ELSE 0 END) 
 ```
