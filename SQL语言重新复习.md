@@ -73,6 +73,7 @@ comes down to some basics
 **SubQuery 以及 Correlated Query**
 - [x] where后的扩展
 - [x] Scoping Rule: 一个**subquery里面的attribute属于自己的from table**里面，如果没有逐层往外扩展！ 见下例
+- [x] Correlated:  每次subquery的结果都要根据外部变量evaluate很多次
 ```SQL
 select title 
 from movie as old
