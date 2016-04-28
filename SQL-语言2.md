@@ -1,0 +1,16 @@
+## From 以及 Where的扩展
+
+**From,  此时必须要有alias变量来表示暂时create的table, 下例中的P**
+```sql
+select Id from 
+(select X.Id from Person X, Person Y where X.Id > Y.Id && X.Email = Y.Email) P
+```
+
+
+**Where 后用`select count(X)` 做条件的很常用**
+```SQL
+select Y.Name, X.Name, X.Salary
+from Employee X, Department Y
+where X.departmentId = Y.Id and 
+(select count(distinct Salary) from Employee where DepartmentId = X.DepartmentId and Salary > X.Salary) < 3
+```
