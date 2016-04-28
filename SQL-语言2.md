@@ -1,3 +1,11 @@
+## Select 探秘
+- [x] 可以是对其余select 变量一个取值都对应着一个的值的变量？
+```SQL
+Select Score, (select count(distinct Y.Score) from Scores Y where Y.Score >= X.Score) Rank
+from Scores X
+order by Score DESC
+```
+
 ## From 以及 Where的扩展
 
 **From,  此时必须要有alias变量来表示暂时create的table, 下例中的P**
